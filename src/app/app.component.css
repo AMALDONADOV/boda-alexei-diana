@@ -1,6 +1,6 @@
 @font-face {
   font-family: 'Boda_B_C';
-  src: url('https://bvasquez-code.github.io/AppWedding/assets/font/LTStreetwayNeue-Regular.otf') format('truetype');
+  src: url('https://amaldonadov.github.io/boda-alexei-diana/assets/font/LTStreetwayNeue-Regular.otf') format('truetype');
 }
 
 .container-body {
@@ -11,7 +11,7 @@
 
 .container-body-img {
   background-color: rgba(233, 199, 199, 0.1);
-  background-image: url('https://bvasquez-code.github.io/AppWedding/assets/img/fondo18.jpg');
+  background-image: url('https://amaldonadov.github.io/boda-alexei-diana/assets/img/fondo18.jpg');
   font-family: 'Boda_B_C';
   color : #111111;
   background-size: 100% auto;
@@ -43,7 +43,7 @@
 
 @font-face {
   font-family: 'Boda_B_C2';
-  src: url('https://bvasquez-code.github.io/AppWedding/assets/font/Achieve.otf') format('truetype');
+  src: url('https://amaldonadov.github.io/boda-alexei-diana/assets/font/Achieve.otf') format('truetype');
 }
 
 .txt-coral-title {

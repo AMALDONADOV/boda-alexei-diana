@@ -12,7 +12,7 @@ export class AppComponent implements OnInit, OnDestroy,AfterViewInit  {
   
   title = 'app_invitacion_boda';
   isMobile: boolean = false;
-  private targetDate = new Date('2024-09-21T16:00:00').getTime();
+  private targetDate = new Date('2026-10-24T18:15:00').getTime();
   private subscription: Subscription = new Subscription;
   public countdown: string = "";
 
@@ -89,18 +89,18 @@ export class AppComponent implements OnInit, OnDestroy,AfterViewInit  {
 
 
   redirectToMapSanAntonio() {
-    const url = 'https://www.google.com/maps/place/Basilica+San+Antonio+de+Padua/@-6.7738559,-79.8426107,15z/data=!4m6!3m5!1s0x904cef27b4875673:0x6d358ca45f68786c!8m2!3d-6.7738559!4d-79.8426107!16s%2Fg%2F1hc3pdwj_?entry=ttu';
+    const url = 'https://www.google.com/maps/place/Bas%C3%ADlica+y+Catedral+de+Santa+Mar%C3%ADa+-+Diocesis+de+Chiclayo./@-6.7716849,-79.8379488,17z/data=!3m1!4b1!4m6!3m5!1s0x904cef2428151555:0x449877a44b16b062!8m2!3d-6.7716849!4d-79.8379488!16s%2Fg%2F1229drwb?entry=ttu';
     window.open(url, '_blank');
   }
 
   redirectToMapCastilloLuna() {
-    const url = 'https://www.google.com/maps/place/Castillo+de+Luna+Recepciones/@-6.7961127,-79.881159,15z/data=!4m6!3m5!1s0x904cef98ebd5daaf:0xc7efc06ac5d36946!8m2!3d-6.7961127!4d-79.881159!16s%2Fg%2F11c1psrrd8?entry=ttu';
+    const url = 'https://www.google.com/maps/place/EVENTOS+Y+RECEPCIONES+%E2%80%9CEL+GOLF%E2%80%9D/@-6.7983037,-79.8865953,17z/data=!3m1!4b1!4m6!3m5!1s0x904cef974c9100c1:0x8907446a8f2bea6e!8m2!3d-6.7983037!4d-79.8865953!16s%2Fg%2F11clysvvdq?entry=ttu';
     window.open(url, '_blank');
   }
 
   redirectToWhatsApp() {
-    const phoneNumber = '+51968238218';
-    const message = '¡Hola! soy [nombre]. Confirmo mi asistencia a la boda de Braulio y Claudia para el día 21 de septiembre';
+    const phoneNumber = '+51995131608';
+    const message = '¡Hola! soy [nombre]. Confirmo mi asistencia a la boda de Alexei y Diana para el día 24 de agosto de 2024. ¡Gracias por la invitación!';
     const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
     window.open(whatsappUrl, '_blank');
   }
@@ -200,7 +200,7 @@ export class AppComponent implements OnInit, OnDestroy,AfterViewInit  {
 
   playMusic(): void {
     const audio = this.renderer.createElement('audio');
-    this.renderer.setAttribute(audio, 'src', './assets/music/audio.mp3');
+    this.renderer.setAttribute(audio, 'src', './assets/music/audio2.mp3');
     this.renderer.setAttribute(audio, 'autoplay', 'true');
     this.renderer.setAttribute(audio, 'loop', 'true');
     this.renderer.appendChild(document.body, audio);
